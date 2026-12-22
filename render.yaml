@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: porthole
+    runtime: node
+    plan: free
+    buildCommand: node --version
+    startCommand: node --max-old-space-size=190 --max-semi-space-size=8 server.mjs
+    healthCheckPath: /__wp/health
+    envVars:
+      - key: LINK_KEY
+        generateValue: true

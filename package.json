@@ -1,0 +1,11 @@
+{
+  "name": "porthole",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22 <27"
+  },
+  "scripts": {
+    "start": "node --max-old-space-size=190 --max-semi-space-size=8 server.mjs"
+  }
+}
